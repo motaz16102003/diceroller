@@ -48,7 +48,7 @@ fun App() {
         else -> R.drawable.dice_6
     }
     Column(Modifier.fillMaxSize(), Arrangement.Center, Alignment.CenterHorizontally) {
-        Image(painterResource(image), contentDescription = "Dice $result", Modifier.size(200.dp))
+        Image(painterResource(image), contentDescription = "Dice $result", Modifier.size(width = 200.dp, height = 174.dp))
         Spacer(Modifier.height(24.dp))
         Button(onClick = { result = (1..6).random() }) { Text("Roll") }
     }
